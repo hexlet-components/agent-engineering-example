@@ -1,4 +1,10 @@
+[![Хекслет](https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_primary_rus.svg#gh-light-mode-only)](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=agent-engineering-example)[![Хекслет](https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_white_rus.svg#gh-dark-mode-only)](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=agent-engineering-example)
+
 # Триаж входящих тикетов на OpenAI Agents SDK
+
+[![Check](https://github.com/hexlet-components/agent-engineering-example/actions/workflows/check.yml/badge.svg)](https://github.com/hexlet-components/agent-engineering-example/actions/workflows/check.yml)
+
+Проект создаёт и поддерживает команда [Хекслета](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=agent-engineering-example), образовательного проекта.
 
 Автор T-42 получил пустой CSV при экспорте. Агент читает обращение в учебном трекере и предлагает следующий шаг. Номер похожего тикета помогает найти сведения, а решение о повторе или завершении принимает приложение. Реализации на Python и TypeScript используют одни и те же тикеты, инструкции и подготовленные ответы модели.
 
