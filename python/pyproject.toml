@@ -4,9 +4,9 @@ version = "0.1.0"
 description = "Ticket triage with OpenAI Agents SDK"
 requires-python = ">=3.14"
 dependencies = [
-    "mcp==2.3.0",
-    "openai-agents==0.25.0",
-    "openai==3.57.0",
+    "mcp==2.4.1",
+    "openai-agents==0.30.0",
+    "openai==3.76.1",
     "pydantic==2.14.4",
 ]
 
